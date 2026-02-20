@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Luxury Stay</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Hotel Luxury Stay</h1>
+    <p>Descansa con elegancia y confort</p>
+</header>
+
+<section class="habitacion">
+    <h2>Habitación Simple</h2>
+    <p class="precio">1000 € / noche</p>
+    <ul>
+        <li>Cama King Size</li>
+        <li>WiFi gratuito</li>
+        <li>Desayuno incluido</li>
+        <li>Baño privado</li>
+    </ul>
+
+    <a class="btn-whatsapp" 
+       href="https://wa.me/34123456789?text=Hola%20quiero%20reservar%20una%20habitacion%20simple"
+       target="_blank">
+       Reservar por WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Hotel Luxury Stay - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.habitacion {
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.precio {
+    font-size: 28px;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+https://wa.me/3875311084
